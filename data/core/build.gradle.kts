@@ -24,7 +24,7 @@ dependencies {
     implementation("com.twelvemonkeys.imageio:imageio-metadata:3.15.3")
     implementation("com.twelvemonkeys.imageio:imageio-webp:3.15.3")
 
-    implementation("tools.jackson.core:jackson-core:3.3.0")
+    implementation("tools.jackson.core:jackson-core:3.3.1")
     implementation("com.fasterxml.jackson.core:jackson-annotations:2.23")
     implementation("tools.jackson.core:jackson-databind:3.3.1")
 
