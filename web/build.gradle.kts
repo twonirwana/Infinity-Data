@@ -11,7 +11,7 @@ dependencies {
     implementation("io.javalin:javalin-rendering-thymeleaf:7.3.0")
     implementation("io.javalin:javalin-micrometer:7.3.0")
     implementation("io.micrometer:micrometer-registry-prometheus:1.18.1")
-    implementation("org.thymeleaf:thymeleaf:3.1.7.RELEASE")
+    implementation("org.thymeleaf:thymeleaf:3.1.8.RELEASE")
     implementation("org.apache.commons:commons-text:1.15.0")
 
     implementation(project(":data"))
